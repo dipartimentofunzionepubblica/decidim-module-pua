@@ -13,8 +13,9 @@ module Decidim
 
       validates :nickname, presence: true
 
+      # Decidim 0.28 accetta nel nickname solo lettere minuscole
       def normalized_nickname
-        nickname
+        nickname.to_s.strip.downcase
       end
 
       def raw_data

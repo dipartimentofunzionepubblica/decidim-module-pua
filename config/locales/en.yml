@@ -75,14 +75,14 @@ en:
             blank: "The username is required."
           nickname:
             blank: "The nickname is required."
-            invalid: "The nickname may only contain letters, numbers, hyphens (-) and underscores (_), without spaces."
+            invalid: "The nickname may only contain lowercase letters, numbers, hyphens (-) and underscores (_), without spaces."
             taken: "This nickname is already used by another user. Please choose a different one."
             too_long: "The nickname may contain at most %{count} characters."
           email:
             taken: "This email address is already associated with another account."
         new:
           complete_profile: Complete profile
-          nickname_help: Your alias in %{organization}. Can only contain letters, numbers, '-' and '_'.
+          nickname_help: Your alias in %{organization}. Can only contain lowercase letters, numbers, hyphens (-) and underscores (_), without spaces.
           sign_up: Please complete your profile
           subtitle: Please fill in the following form in order to complete the sign up
           username_help: Public name that appears on your posts. With the aim of guaranteeing the anonymity, can be any name.

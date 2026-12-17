@@ -73,14 +73,14 @@ it:
             blank: "Il nome utente è obbligatorio."
           nickname:
             blank: "Il nickname è obbligatorio."
-            invalid: "Il nickname può contenere soltanto lettere, numeri, trattini (-) e trattini bassi (_), senza spazi."
+            invalid: "Il nickname può contenere soltanto lettere minuscole, numeri, trattini (-) e trattini bassi (_), senza spazi."
             taken: "Questo nickname è già utilizzato da un altro utente. Ti invitiamo a sceglierne uno diverso."
             too_long: "Il nickname può contenere al massimo %{count} caratteri."
           email:
             taken: "Questo indirizzo email è già associato a un altro account."
         new:
-          complete_profile: Completa il profile
-          nickname_help: Il tuo alias in %{organization}. Può contenere solo lettere, numeri, '-' e '_'.
+          complete_profile: Completa il profilo
+          nickname_help: Il tuo alias in %{organization}. Può contenere soltanto lettere minuscole, numeri, trattini (-) e trattini bassi (_), senza spazi.
           sign_up: Completa il tuo profilo
           subtitle: Si prega di compilare il seguente modulo per completare la registrazione
           username_help: Username che appare nei tuoi post. Al fine di garantire l'anonimato, può essere qualsiasi nome.

@@ -80,7 +80,8 @@ module Decidim
         else
           if verified_e.present? && (u = current_organization.users.find_by(email: verified_e))
             form_params[:name] = u.name
-            form_params[:nickname] = u.nickname
+            # Il nickname scritto nel form prevale su quello del vecchio account, proposto in minuscolo
+            form_params[:nickname] = params.dig(:user, :nickname).presence || u.nickname.to_s.downcase
           else
             form_params[:name] = params.dig(:user, :name) if params.dig(:user, :name).present? && isnt_cie_or_cns?(current_provider)
             form_params[:nickname] = params.dig(:user, :nickname) if params.dig(:user, :nickname).present? && isnt_cie_or_cns?(current_provider)
