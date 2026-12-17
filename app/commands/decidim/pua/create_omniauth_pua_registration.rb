@@ -26,7 +26,7 @@ module Decidim
           # @user.nickname = form.normalized_nickname if form.invitation_token.present?
           # @user.name = form.name if form.invitation_token.present?
           @user.name = form.name
-          @user.nickname = form.nickname
+          @user.nickname = form.normalized_nickname
           @user.password = generated_password
           @user.password_confirmation = generated_password
         else
